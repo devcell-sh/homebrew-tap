@@ -4,21 +4,21 @@ cask "devcell-dev" do
 
   on_macos do
     on_arm do
-      sha256 "630d235ee4ef5968ea346f72458355102be2725d81961b2aad577fc63413026c"
+      sha256 "06c7f909df58c3caa87db7bf9c81315ebecdd6e245eb36d840128cac480cccc6"
       url "https://github.com/devcell-sh/devcell/releases/download/v#{version}/devcell-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "711103a65c8216e5669fef970c290be424225b39065a3ed8f149f21d8a5a66dd"
+      sha256 "5a6b9bcc75c34083f3f1abbf2370b3ab3f250195b39da9917d97a66ffed39522"
       url "https://github.com/devcell-sh/devcell/releases/download/v#{version}/devcell-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "2da5bdde0ce85c23d832c905a9192542d05989788a456ccb6298ea64e16f31b6"
+      sha256 "898c656e6c355287865cde355a34d8927eac58f9b254a6efe4b515a1e6518f72"
       url "https://github.com/devcell-sh/devcell/releases/download/v#{version}/devcell-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "70b809284f661c90a361c2cd41344ece1096abe39d088674877fb9f460d2deff"
+      sha256 "cc176c73d99c91bd7b81cb94f50e1ca804f0d730501ee81c35e267687f0d876a"
       url "https://github.com/devcell-sh/devcell/releases/download/v#{version}/devcell-linux-amd64.tar.gz"
     end
   end
